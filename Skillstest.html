@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>OBMC Enrollment Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top-bar">
+     <div class="logo-container">
+        <img src="logo.png" alt="School Logo" class="logo-img">
+        <span class="logo-text">Enroll Now</span>
+    </div>
+
+    <div class="search">
+        <input type="text" placeholder="Search">
+        <button>Search</button>
+    </div>
+</header>
+
+<div class="container">
+    <h1>OBMC Student Enrollment Form</h1>
+   
+
+    <form>
+        <h3>Student Information</h3>
+
+        <div class="row">
+            <input type="text" placeholder="First Name" required>
+            <input type="text" placeholder="Last Name" required>
+        </div>
+
+        <div class="row">
+            <input type="date" required>
+            <select required>
+                <option value="">Gender</option>
+                <input type="text" placeholder="Select" required>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+            <select required>
+                <option value="">Grade Level</option>
+                <option>Grade 1</option>
+                <option>Grade 2</option>
+                <option>Grade 3</option>
+                <option>Grade 4</option>
+                <option>Grade 5</option>
+                <option>Grade 6</option>
+                <option>Grade 7</option>
+                <option>Grade 8</option>
+                <option>Grade 9</option>
+                <option>Grade 10</option>
+                <option>Grade 11</option>
+                <option>Grade 12</option>
+            </select>
+        </div>
+
+        <h3>Contact Details</h3>
+
+        <input type="email" placeholder="Email Address" required>
+        <input type="tel" placeholder="Contact Number" required>
+
+        <h3>Other Information</h3>
+
+        <label>
+            <input type="radio" name="mode"> Online
+        </label>
+        <label>
+            <input type="radio" name="mode"> Face-to-Face
+        </label>
+
+        <label class="checkbox">
+        <button class="submit-btn">Submit Enrollment</button>
+    </form>
+</div>
+
+
+
+</body>
+</html>
